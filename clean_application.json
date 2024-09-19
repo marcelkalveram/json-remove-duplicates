@@ -1,0 +1,1769 @@
+{
+  "_id": "61e8666b010a37023e3d99a3",
+  "account_id": "5eb08b3c32ceea001d8d36c9",
+  "copying": false,
+  "credential_count": 0,
+  "field_count": 31,
+  "first_created": "2022-01-01T01:00:00.000Z",
+  "name": "New App",
+  "object_count": 5,
+  "scene_count": 9,
+  "slug": "new-app",
+  "status": "active",
+  "task_count": 0,
+  "thumb_count": 0,
+  "user_id": "5eb08b3c32ceea001d8d36c8",
+  "view_count": 10,
+  "counts": {
+    "asset_count": 0,
+    "asset_size": 0,
+    "total_entries": 0
+  },
+  "design": {
+    "components": {
+      "notifications": {
+        "bg_color": "#2f96b4",
+        "color": "#ffffff"
+      }
+    },
+    "general": {
+      "font": "Default (Roboto)",
+      "theme": "kn-beta",
+      "buttons": {
+        "bg_color": "#00396D",
+        "color": "#ffffff"
+      },
+      "links": {
+        "color": "#43a1c6"
+      },
+      "tables": {
+        "dividers": true,
+        "hover": false,
+        "spacing": "m",
+        "striped": true,
+        "style": "clean"
+      }
+    },
+    "regions": {
+      "body": {
+        "full_width": false
+      },
+      "header": {
+        "bg_color": "#023F74",
+        "menu": {
+          "color": "#ffffff",
+          "format": "buttons",
+          "outline_or_fill_color": "#2f96b4",
+          "show": true,
+          "user_auth_based": false
+        },
+        "title": {
+          "color": "#ffffff",
+          "show_logo": false
+        }
+      }
+    }
+  },
+  "distributions": [],
+  "ecommerce": {
+    "enabled": false
+  },
+  "feature_flags": [
+    false
+  ],
+  "layout": {
+    "app_menu_auth": true,
+    "entry_scene_menu": true,
+    "theme": "kn-beta"
+  },
+  "payment_processors": [],
+  "settings": {
+    "cluster": "us-east",
+    "embed_login_method": "cookies",
+    "geo": false,
+    "https_redirect": true,
+    "ignoreBilling": false,
+    "mongo": "devenv",
+    "new_count": true,
+    "powered_by_link": false,
+    "registration_migration_status": "completed",
+    "scriptProtectionEnabled": true,
+    "should_purge_record_history": false,
+    "solr": "devenv",
+    "support_access": true,
+    "timezone": "Eastern Time (US & Canada)",
+    "timezone_dst": "3600",
+    "timezone_offset": "-18000",
+    "use_multiple_api_subdomains": false,
+    "v3_beta": false,
+    "v3_open_beta": true
+  },
+  "tasks": [],
+  "users": {
+    "enabled": true,
+    "registration": "closed",
+    "scope": "scene"
+  },
+  "versions": [
+    {
+      "_id": "61e8666b010a37023e3d99a4",
+      "status": "live",
+      "objects": [
+        {
+          "_id": "61e869d51137bc002545fedc",
+          "identifier": "field_1",
+          "key": "object_1",
+          "name": "Products",
+          "status": "current",
+          "template": "product",
+          "type": "StandardObject",
+          "user": false,
+          "connections": {
+            "inbound": [],
+            "outbound": []
+          },
+          "fields": [
+            {
+              "_id": "61e869d51137bc002545fede",
+              "conditional": false,
+              "key": "field_1",
+              "name": "Products Name",
+              "required": true,
+              "type": "short_text",
+              "unique": false,
+              "user": false,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869d51137bc002545fedf",
+              "conditional": false,
+              "key": "field_2",
+              "name": "Product ID",
+              "required": false,
+              "type": "auto_increment",
+              "unique": false,
+              "user": false,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869d51137bc002545fee0",
+              "conditional": false,
+              "key": "field_3",
+              "name": "Image",
+              "required": false,
+              "type": "image",
+              "unique": false,
+              "user": false,
+              "format": {
+                "source": "upload",
+                "thumbs": []
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869d51137bc002545fee1",
+              "conditional": false,
+              "key": "field_4",
+              "name": "Description",
+              "required": false,
+              "type": "paragraph_text",
+              "unique": false,
+              "user": false,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869d51137bc002545fee3",
+              "conditional": false,
+              "key": "field_5",
+              "name": "Price",
+              "required": false,
+              "type": "currency",
+              "unique": false,
+              "user": false,
+              "format": {
+                "format": "$"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869d51137bc002545fee4",
+              "conditional": false,
+              "default": false,
+              "key": "field_6",
+              "name": "Available",
+              "required": false,
+              "type": "boolean",
+              "unique": false,
+              "user": false,
+              "format": {
+                "default": false,
+                "format": "yes_no",
+                "input": "dropdown",
+                "required": false
+              },
+              "rules": [],
+              "validation": []
+            }
+          ],
+          "inflections": {
+            "plural": "Products",
+            "singular": "Product"
+          },
+          "tasks": []
+        },
+        {
+          "_id": "61e869e11137bc002545fee5",
+          "identifier": "field_7",
+          "key": "object_2",
+          "name": "Accounts",
+          "profile_key": "all_users",
+          "status": "current",
+          "type": "UserObject",
+          "user": true,
+          "connections": {
+            "inbound": [],
+            "outbound": []
+          },
+          "fields": [
+            {
+              "_id": "61e869e11137bc002545fee7",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_7",
+              "name": "Name",
+              "required": true,
+              "type": "name",
+              "unique": false,
+              "user": true,
+              "format": {
+                "format": "First Last"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869e11137bc002545fee8",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_8",
+              "name": "Email",
+              "required": true,
+              "type": "email",
+              "unique": true,
+              "user": true,
+              "format": {
+                "label": "",
+                "text_format": "url"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869e11137bc002545fee9",
+              "conditional": false,
+              "format": null,
+              "immutable": true,
+              "key": "field_9",
+              "name": "Password",
+              "required": true,
+              "type": "password",
+              "unique": true,
+              "user": true,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869e11137bc002545feea",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_10",
+              "name": "User Status",
+              "required": true,
+              "type": "multiple_choice",
+              "unique": false,
+              "user": true,
+              "format": {
+                "default": "active",
+                "options": [
+                  "active",
+                  "inactive",
+                  "pending approval"
+                ]
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e869e11137bc002545feeb",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_11",
+              "name": "User Roles",
+              "required": false,
+              "type": "user_roles",
+              "unique": false,
+              "user": true,
+              "rules": [],
+              "validation": []
+            }
+          ],
+          "inflections": {
+            "plural": "Accounts",
+            "singular": "Account"
+          },
+          "tasks": []
+        },
+        {
+          "_id": "61e86a121137bc002545fef0",
+          "identifier": "field_12",
+          "key": "object_3",
+          "name": "Managers",
+          "profile_key": "profile_3",
+          "status": "current",
+          "template": "",
+          "type": "UserObject",
+          "user": true,
+          "connections": {
+            "inbound": [],
+            "outbound": []
+          },
+          "fields": [
+            {
+              "_id": "61e86a121137bc002545fef2",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_12",
+              "name": "Name",
+              "required": true,
+              "type": "name",
+              "unique": false,
+              "user": true,
+              "format": {
+                "format": "First Last"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a121137bc002545fef3",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_13",
+              "name": "Email",
+              "required": true,
+              "type": "email",
+              "unique": true,
+              "user": true,
+              "format": {
+                "label": "",
+                "text_format": "url"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a121137bc002545fef4",
+              "conditional": false,
+              "format": null,
+              "immutable": true,
+              "key": "field_14",
+              "name": "Password",
+              "required": true,
+              "type": "password",
+              "unique": true,
+              "user": true,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a121137bc002545fef5",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_15",
+              "name": "User Status",
+              "required": true,
+              "type": "multiple_choice",
+              "unique": false,
+              "user": true,
+              "format": {
+                "default": "active",
+                "options": [
+                  "active",
+                  "inactive",
+                  "pending approval"
+                ]
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a121137bc002545fef6",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_16",
+              "name": "User Roles",
+              "required": false,
+              "type": "user_roles",
+              "unique": false,
+              "user": true,
+              "rules": [],
+              "validation": []
+            }
+          ],
+          "inflections": {
+            "plural": "Managers",
+            "singular": "Manager"
+          },
+          "tasks": []
+        },
+        {
+          "_id": "61e86a181137bc002545fef8",
+          "identifier": "field_17",
+          "key": "object_4",
+          "name": "Employees",
+          "profile_key": "profile_4",
+          "status": "current",
+          "template": "",
+          "type": "UserObject",
+          "user": true,
+          "connections": {
+            "inbound": [],
+            "outbound": []
+          },
+          "fields": [
+            {
+              "_id": "61e86a181137bc002545fefa",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_17",
+              "name": "Name",
+              "required": true,
+              "type": "name",
+              "unique": false,
+              "user": true,
+              "format": {
+                "format": "First Last"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a181137bc002545fefb",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_18",
+              "name": "Email",
+              "required": true,
+              "type": "email",
+              "unique": true,
+              "user": true,
+              "format": {
+                "label": "",
+                "text_format": "url"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a181137bc002545fefc",
+              "conditional": false,
+              "format": null,
+              "immutable": true,
+              "key": "field_19",
+              "name": "Password",
+              "required": true,
+              "type": "password",
+              "unique": true,
+              "user": true,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a181137bc002545fefd",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_20",
+              "name": "User Status",
+              "required": true,
+              "type": "multiple_choice",
+              "unique": false,
+              "user": true,
+              "format": {
+                "default": "active",
+                "options": [
+                  "active",
+                  "inactive",
+                  "pending approval"
+                ]
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a181137bc002545fefe",
+              "conditional": false,
+              "immutable": true,
+              "key": "field_21",
+              "name": "User Roles",
+              "required": false,
+              "type": "user_roles",
+              "unique": false,
+              "user": true,
+              "rules": [],
+              "validation": []
+            }
+          ],
+          "inflections": {
+            "plural": "Employees",
+            "singular": "Employee"
+          },
+          "tasks": []
+        },
+        {
+          "_id": "61e86a2c1137bc002545ff00",
+          "identifier": "field_22",
+          "key": "object_5",
+          "name": "Orders",
+          "status": "current",
+          "template": "order",
+          "type": "StandardObject",
+          "user": false,
+          "connections": {
+            "inbound": [],
+            "outbound": []
+          },
+          "fields": [
+            {
+              "_id": "61e86a2c1137bc002545ff02",
+              "conditional": false,
+              "key": "field_22",
+              "name": "Orders Name",
+              "required": true,
+              "type": "short_text",
+              "unique": false,
+              "user": false,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff03",
+              "conditional": false,
+              "key": "field_23",
+              "name": "Order ID",
+              "required": false,
+              "type": "auto_increment",
+              "unique": false,
+              "user": false,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff04",
+              "conditional": false,
+              "key": "field_24",
+              "name": "Status",
+              "required": false,
+              "type": "multiple_choice",
+              "unique": false,
+              "user": false,
+              "format": {
+                "blank": "Select...",
+                "default": "kn-blank",
+                "sorting": "alphabetical",
+                "type": "single",
+                "options": [
+                  "New",
+                  "Active",
+                  "Shipped",
+                  "Returned"
+                ]
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff05",
+              "conditional": false,
+              "key": "field_15",
+              "name": "Description",
+              "required": false,
+              "type": "paragraph_text",
+              "unique": false,
+              "user": false,
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff06",
+              "conditional": false,
+              "key": "field_26",
+              "name": "Total",
+              "required": false,
+              "type": "currency",
+              "unique": false,
+              "user": false,
+              "format": {
+                "format": "$"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff07",
+              "conditional": false,
+              "key": "field_27",
+              "name": "Order Date",
+              "required": false,
+              "type": "date_time",
+              "unique": false,
+              "user": false,
+              "format": {
+                "calendar": false,
+                "date_format": "mm/dd/yyyy",
+                "default_time": "none",
+                "default_type": "current",
+                "time_format": "Ignore Time",
+                "time_type": "current"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff08",
+              "conditional": false,
+              "key": "field_28",
+              "name": "Ship Date",
+              "required": false,
+              "type": "date_time",
+              "unique": false,
+              "user": false,
+              "format": {
+                "calendar": false,
+                "date_format": "mm/dd/yyyy",
+                "default_time": "none",
+                "default_type": "current",
+                "time_format": "Ignore Time",
+                "time_type": "current"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff09",
+              "conditional": false,
+              "key": "field_29",
+              "name": "Shipping Address",
+              "required": false,
+              "type": "address",
+              "unique": false,
+              "user": false,
+              "format": {
+                "enable_autocomplete": false,
+                "format": "US",
+                "input": "address"
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff0a",
+              "conditional": false,
+              "key": "field_30",
+              "name": "Ship Type",
+              "required": false,
+              "type": "multiple_choice",
+              "unique": false,
+              "user": false,
+              "format": {
+                "blank": "Select...",
+                "default": "kn-blank",
+                "sorting": "alphabetical",
+                "type": "single",
+                "options": [
+                  "Same Day",
+                  "Next Day",
+                  "Standard"
+                ]
+              },
+              "rules": [],
+              "validation": []
+            },
+            {
+              "_id": "61e86a2c1137bc002545ff0b",
+              "conditional": false,
+              "key": "field_31",
+              "name": "Customer",
+              "required": false,
+              "type": "short_text",
+              "unique": false,
+              "user": false,
+              "rules": [],
+              "validation": []
+            }
+          ],
+          "inflections": {
+            "plural": "Orders",
+            "singular": "Order"
+          },
+          "tasks": []
+        }
+      ],
+      "scenes": [
+        {
+          "_id": "61e8666b010a37023e3d99a5",
+          "key": "scene_1",
+          "name": "Home",
+          "parent": "home-login",
+          "slug": "home",
+          "groups": [
+            {
+              "columns": [
+                {
+                  "width": 100,
+                  "keys": [
+                    "view_4"
+                  ]
+                }
+              ]
+            }
+          ],
+          "views": [
+            {
+              "_id": "61e86a5d1137bc002545ff11",
+              "description": "",
+              "format": "none",
+              "key": "view_4",
+              "label": "Menu",
+              "name": "Menu",
+              "title": "",
+              "type": "menu",
+              "columns": [],
+              "groups": [],
+              "inputs": [],
+              "links": [
+                {
+                  "name": "Products",
+                  "scene": "products",
+                  "type": "scene"
+                },
+                {
+                  "name": "Orders",
+                  "scene": "orders",
+                  "type": "scene"
+                }
+              ],
+              "source": {
+                "limit": "",
+                "type": "database",
+                "criteria": {
+                  "match": "all",
+                  "groups": [],
+                  "rules": []
+                },
+                "sort": []
+              }
+            }
+          ]
+        },
+        {
+          "_id": "61e86a411137bc002545ff0d",
+          "key": "scene_3",
+          "name": "Home Login",
+          "object": null,
+          "parent": null,
+          "slug": "home-login",
+          "type": "authentication",
+          "groups": [],
+          "views": [
+            {
+              "_id": "61e86a411137bc002545ff0e",
+              "description": "Enter your email address and password to login.",
+              "key": "view_3",
+              "limit_profile_access": false,
+              "name": "Login Form",
+              "registration_type": "closed",
+              "title": "Login",
+              "type": "login",
+              "allowed_profiles": [],
+              "columns": [],
+              "inputs": [],
+              "links": []
+            }
+          ]
+        },
+        {
+          "_id": "61e869e11137bc002545feec",
+          "key": "scene_2",
+          "limit_profile_access": false,
+          "name": "Account Settings",
+          "slug": "account-settings",
+          "type": "user",
+          "allowed_profiles": [],
+          "groups": [],
+          "views": [
+            {
+              "_id": "61e869e11137bc002545feed",
+              "action": "update",
+              "description": "",
+              "key": "view_1",
+              "name": "Account Settings",
+              "title": "Account Settings",
+              "type": "form",
+              "columns": [],
+              "groups": [
+                {
+                  "columns": [
+                    {
+                      "inputs": [
+                        {
+                          "id": "field_7",
+                          "key": "field_7",
+                          "label": "Name",
+                          "type": "name",
+                          "field": {
+                            "key": "field_7"
+                          }
+                        },
+                        {
+                          "id": "field_8",
+                          "key": "field_8",
+                          "label": "Email",
+                          "type": "email",
+                          "field": {
+                            "key": "field_8"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "inputs": [],
+              "links": [],
+              "rules": {
+                "submits": [
+                  {
+                    "action": "message",
+                    "is_default": true,
+                    "key": "submit_1",
+                    "message": "Your account settings have been updated.",
+                    "reload_show": true
+                  }
+                ]
+              },
+              "source": {
+                "authenticated_user": true,
+                "object": "object_2"
+              }
+            },
+            {
+              "_id": "61e869e11137bc002545feee",
+              "action": "update",
+              "description": "",
+              "key": "view_2",
+              "name": "Change Password",
+              "title": "Change Password",
+              "type": "form",
+              "columns": [],
+              "groups": [
+                {
+                  "columns": [
+                    {
+                      "inputs": [
+                        {
+                          "action_authenticate": true,
+                          "action_update": true,
+                          "id": "field_9",
+                          "key": "field_9",
+                          "label": "Password",
+                          "label_authenticate": "Current Password",
+                          "label_update": "New Password",
+                          "type": "password",
+                          "field": {
+                            "key": "field_9"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "inputs": [],
+              "links": [],
+              "rules": {
+                "submits": [
+                  {
+                    "action": "message",
+                    "is_default": true,
+                    "key": "submit_1",
+                    "message": "Password successfully changed.",
+                    "reload_show": true
+                  }
+                ]
+              },
+              "source": {
+                "authenticated_user": true,
+                "object": "object_2"
+              }
+            }
+          ]
+        },
+        {
+          "_id": "61e86a5d1137bc002545ff12",
+          "key": "scene_4",
+          "name": "Products",
+          "parent": "home",
+          "slug": "products",
+          "groups": [],
+          "views": [
+            {
+              "_id": "61e86a5d1137bc002545ff13",
+              "allow_exporting": false,
+              "allow_preset_filters": false,
+              "description": "",
+              "filter_fields": "view",
+              "filter_type": "fields",
+              "key": "view_5",
+              "keyword_search": true,
+              "name": "Products",
+              "no_data_text": "No data",
+              "rows_per_page": "25",
+              "title": "Products",
+              "type": "table",
+              "columns": [
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Products Name",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_1"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Product ID",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_2"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Image",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_3"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Description",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_4"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Price",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_5"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Available",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_6"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Edit Product",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "edit",
+                  "link_type": "text",
+                  "scene": "edit-product",
+                  "sortable": false,
+                  "type": "link",
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Product Details",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "view",
+                  "link_type": "text",
+                  "scene": "product-details",
+                  "sortable": false,
+                  "type": "link",
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                }
+              ],
+              "groups": [],
+              "inputs": [],
+              "links": [],
+              "menu_filters": [],
+              "preset_filters": [],
+              "source": {
+                "limit": null,
+                "object": "object_1",
+                "criteria": {
+                  "match": "all",
+                  "groups": [],
+                  "rules": []
+                },
+                "sort": [
+                  {
+                    "field": "field_1",
+                    "order": "asc"
+                  }
+                ]
+              },
+              "totals": []
+            }
+          ]
+        },
+        {
+          "_id": "61e86a5d1137bc002545ff14",
+          "key": "scene_5",
+          "name": "Edit Product",
+          "object": "object_1",
+          "parent": "products",
+          "slug": "edit-product",
+          "groups": [],
+          "views": [
+            {
+              "_id": "61e86a5d1137bc002545ff15",
+              "action": "update",
+              "alert": "none",
+              "description": "",
+              "key": "view_6",
+              "name": "Edit Product",
+              "title": "Edit Product",
+              "type": "form",
+              "columns": [],
+              "groups": [
+                {
+                  "columns": [
+                    {
+                      "inputs": [
+                        {
+                          "label": "Products Name",
+                          "type": "text_field",
+                          "field": {
+                            "key": "field_1"
+                          }
+                        },
+                        {
+                          "label": "Image",
+                          "type": "upload",
+                          "field": {
+                            "key": "field_3"
+                          }
+                        },
+                        {
+                          "label": "Description",
+                          "type": "text_area",
+                          "field": {
+                            "key": "field_4"
+                          }
+                        },
+                        {
+                          "label": "Price",
+                          "type": "text_field",
+                          "field": {
+                            "key": "field_5"
+                          }
+                        },
+                        {
+                          "label": "Available",
+                          "type": "boolean",
+                          "field": {
+                            "key": "field_6"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "inputs": [],
+              "links": [],
+              "rules": {
+                "submits": [
+                  {
+                    "action": "message",
+                    "is_default": true,
+                    "key": "submit_1",
+                    "message": "Form successfully submitted.",
+                    "reload_show": true
+                  }
+                ]
+              },
+              "source": {
+                "object": "object_1"
+              }
+            }
+          ]
+        },
+        {
+          "_id": "61e86a5d1137bc002545ff16",
+          "key": "scene_6",
+          "name": "Product Details",
+          "object": "object_1",
+          "parent": "products",
+          "slug": "product-details",
+          "groups": [],
+          "views": [
+            {
+              "_id": "61e86a5d1137bc002545ff17",
+              "description": "",
+              "key": "view_7",
+              "label_format": "left",
+              "layout": "full",
+              "name": "Product",
+              "title": "Product Details",
+              "type": "details",
+              "columns": [
+                {
+                  "width": 100,
+                  "groups": [
+                    {
+                      "columns": [
+                        [
+                          {
+                            "key": "field_1",
+                            "name": "Products Name"
+                          },
+                          {
+                            "key": "field_2",
+                            "name": "Product ID"
+                          },
+                          {
+                            "key": "field_3",
+                            "name": "Image"
+                          },
+                          {
+                            "key": "field_4",
+                            "name": "Description"
+                          },
+                          {
+                            "key": "field_5",
+                            "name": "Price"
+                          },
+                          {
+                            "key": "field_6",
+                            "name": "Available"
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "inputs": [],
+              "links": [],
+              "source": {
+                "object": "object_1"
+              }
+            }
+          ]
+        },
+        {
+          "_id": "61e86a841137bc002545ff1c",
+          "key": "scene_7",
+          "name": "Orders",
+          "parent": "home",
+          "slug": "orders",
+          "groups": [],
+          "views": [
+            {
+              "_id": "61e86a841137bc002545ff1d",
+              "allow_exporting": false,
+              "allow_preset_filters": false,
+              "description": "",
+              "filter_fields": "view",
+              "filter_type": "fields",
+              "key": "view_8",
+              "keyword_search": true,
+              "name": "Orders",
+              "no_data_text": "No data",
+              "rows_per_page": "25",
+              "title": "Orders",
+              "type": "table",
+              "columns": [
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Orders Name",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_22"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Order ID",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_23"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Status",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_24"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Description",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_15"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Total",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_26"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Order Date",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "",
+                  "link_type": "text",
+                  "type": "field",
+                  "field": {
+                    "key": "field_27"
+                  },
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Edit Order",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "edit",
+                  "link_type": "text",
+                  "scene": "edit-order",
+                  "sortable": false,
+                  "type": "link",
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                },
+                {
+                  "align": "left",
+                  "conn_link": "",
+                  "conn_separator": "",
+                  "group_sort": "asc",
+                  "grouping": false,
+                  "header": "Order Details",
+                  "ignore_edit": false,
+                  "ignore_summary": false,
+                  "img_gallery": "",
+                  "link_field": "",
+                  "link_text": "view",
+                  "link_type": "text",
+                  "scene": "order-details",
+                  "sortable": false,
+                  "type": "link",
+                  "icon": {
+                    "align": "left",
+                    "icon": ""
+                  },
+                  "rules": [],
+                  "width": {
+                    "amount": "50",
+                    "type": "default",
+                    "units": "px"
+                  }
+                }
+              ],
+              "groups": [],
+              "inputs": [],
+              "links": [],
+              "menu_filters": [],
+              "preset_filters": [],
+              "source": {
+                "limit": null,
+                "object": "object_5",
+                "criteria": {
+                  "match": "all",
+                  "groups": [],
+                  "rules": []
+                },
+                "sort": [
+                  {
+                    "field": "field_22",
+                    "order": "asc"
+                  }
+                ]
+              },
+              "totals": []
+            }
+          ]
+        },
+        {
+          "_id": "61e86a841137bc002545ff1e",
+          "key": "scene_8",
+          "name": "Edit Order",
+          "object": "object_5",
+          "parent": "orders",
+          "slug": "edit-order",
+          "groups": [],
+          "views": [
+            {
+              "_id": "61e86a841137bc002545ff1f",
+              "action": "update",
+              "alert": "none",
+              "description": "",
+              "key": "view_9",
+              "name": "Edit Order",
+              "title": "Edit Order",
+              "type": "form",
+              "columns": [],
+              "groups": [
+                {
+                  "columns": [
+                    {
+                      "inputs": [
+                        {
+                          "label": "Orders Name",
+                          "type": "text_field",
+                          "field": {
+                            "key": "field_22"
+                          }
+                        },
+                        {
+                          "label": "Status",
+                          "type": "combo_box",
+                          "field": {
+                            "key": "field_24"
+                          }
+                        },
+                        {
+                          "label": "Description",
+                          "type": "text_area",
+                          "field": {
+                            "key": "field_15"
+                          }
+                        },
+                        {
+                          "label": "Total",
+                          "type": "text_field",
+                          "field": {
+                            "key": "field_26"
+                          }
+                        },
+                        {
+                          "label": "Order Date",
+                          "type": "text_field",
+                          "field": {
+                            "key": "field_27"
+                          }
+                        },
+                        {
+                          "label": "Ship Date",
+                          "type": "text_field",
+                          "field": {
+                            "key": "field_28"
+                          }
+                        },
+                        {
+                          "label": "Shipping Address",
+                          "type": "text_area",
+                          "field": {
+                            "key": "field_29"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "inputs": [],
+              "links": [],
+              "rules": {
+                "submits": [
+                  {
+                    "action": "message",
+                    "is_default": true,
+                    "key": "submit_1",
+                    "message": "Form successfully submitted.",
+                    "reload_show": true
+                  }
+                ]
+              },
+              "source": {
+                "object": "object_5"
+              }
+            }
+          ]
+        },
+        {
+          "_id": "61e86a841137bc002545ff20",
+          "key": "scene_9",
+          "name": "Order Details",
+          "object": "object_5",
+          "parent": "orders",
+          "slug": "order-details",
+          "groups": [],
+          "views": [
+            {
+              "_id": "61e86a841137bc002545ff21",
+              "description": "",
+              "key": "view_10",
+              "label_format": "left",
+              "layout": "full",
+              "name": "Order",
+              "title": "Order Details",
+              "type": "details",
+              "columns": [
+                {
+                  "width": 100,
+                  "groups": [
+                    {
+                      "columns": [
+                        [
+                          {
+                            "key": "field_22",
+                            "name": "Orders Name"
+                          },
+                          {
+                            "key": "field_23",
+                            "name": "Order ID"
+                          },
+                          {
+                            "key": "field_24",
+                            "name": "Status"
+                          },
+                          {
+                            "key": "field_15",
+                            "name": "Description"
+                          },
+                          {
+                            "key": "field_26",
+                            "name": "Total"
+                          },
+                          {
+                            "key": "field_27",
+                            "name": "Order Date"
+                          },
+                          {
+                            "key": "field_28",
+                            "name": "Ship Date"
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "inputs": [],
+              "links": [],
+              "source": {
+                "object": "object_5"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

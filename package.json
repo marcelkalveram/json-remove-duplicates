@@ -1,0 +1,15 @@
+{
+  "name": "knack-remove-duplicates",
+  "version": "0.0.1",
+  "description": "A node.js tool to remove duplicate entries from a JSON file",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha './**/*.test.js'",
+    "start": "node src/index.js"
+  },
+  "author": "Marcel Kalveram",
+  "license": "",
+  "dependencies": {
+    "mocha": "^10.7.3"
+  }
+}
