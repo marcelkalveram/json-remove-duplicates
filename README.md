@@ -4,6 +4,11 @@
 
 This app sanitizes a JSON tree by traversing a set of given paths and removes duplicate entries based on a sanitizer key.
 
+## Requirements
+
+- npm
+- node.js 10 or above (to support async/await)
+
 ## Installation
 
 To install and run this app:
