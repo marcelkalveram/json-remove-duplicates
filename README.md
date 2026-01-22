@@ -1,4 +1,4 @@
-# knack-remove-duplicates
+# json-remove-duplicates
 
 ## Description
 

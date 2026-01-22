@@ -3,8 +3,8 @@ const writeJson = require("./file/writeJson");
 const traverseTree = require("./tree/traverseTree");
 const createSanitizer = require("./sanitizer/createSanitizer");
 
-const sourceFile = "./mock_application.json";
-const destFile = "./clean_application.json";
+const sourceFile = "./source.json";
+const destFile = "./dest.json";
 
 const paths = [
   "versions.objects",
