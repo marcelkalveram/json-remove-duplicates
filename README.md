@@ -1,4 +1,4 @@
-# ***REMOVED***-remove-duplicates
+# json-remove-duplicates
 
 ## Description
 

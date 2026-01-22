@@ -1,6 +1,6 @@
 {
-  "name": "***REMOVED***-remove-duplicates",
-  "version": "0.0.1",
+  "name": "json-remove-duplicates",
+  "version": "0.0.2",
   "description": "A node.js tool to remove duplicate entries from a JSON file",
   "main": "index.js",
   "scripts": {
